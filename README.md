@@ -1523,6 +1523,8 @@ API | Description | Auth | HTTPS | CORS |
 | [Tokopedia](https://developer.tokopedia.com/openapi/guide/#/) | Tokopedia's Official API for integration of various services from Tokopedia | `OAuth` | Yes | Unknown |
 | [WooCommerce](https://woocommerce.github.io/woocommerce-rest-api-docs/) | WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format | `apiKey` | Yes | Yes |
 
+| [Weatherstack](https://weatherstack.com/) | Real-time and historical weather data API | API Key | ✅ | ✅ |
+
 **[⬆ Back to Index](#index)**
 <br >
 <br >
